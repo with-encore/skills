@@ -17,4 +17,4 @@ Start from [`../template/SKILL.md`](../template/SKILL.md).
 
 | Skill | Description |
 |-------|-------------|
-| _none yet_ | |
+| [whiteboard-to-notion](whiteboard-to-notion/) | Turns a whiteboard photo into a Notion page: notes, tables and action items, with drawings redrawn in Excalidraw and embedded |
