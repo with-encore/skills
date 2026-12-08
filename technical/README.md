@@ -16,6 +16,15 @@ Start from [`../template/SKILL.md`](../template/SKILL.md).
 
 ## Skills
 
-| Skill | Description |
-|-------|-------------|
-| _none yet_ | |
+| Skill | Description | Adapted from |
+|-------|-------------|--------------|
+| [blast-radius](blast-radius/) | Finds what a change could break outside the diff and proves the one fact it's safe because of by running code. Invoked with `/blast-radius` | pstack |
+| [correct](correct/) | Turns mistakes agents keep repeating into architecture, types, lints or tests that make them impossible. Invoked with `/correct` | pstack |
+| [diagnosing-bugs](diagnosing-bugs/) | Debugging discipline: build a fast failing check first, then reproduce, hypothesise, instrument, fix and clean up | Matt Pocock |
+| [engineering-principles](engineering-principles/) | Eight short working principles: fix root causes, attack the premise, prove it works, subtract before you add, and more | pstack |
+| [grilling](grilling/) | Interviews you in rounds, with recommended answers, until a plan or design is fully settled | Matt Pocock |
+| [handoff](handoff/) | Writes a handoff document so a fresh agent session can continue the work. Invoked with `/handoff` | Matt Pocock |
+| [security-and-hardening](security-and-hardening/) | Threat modeling and secure-by-default patterns while building features that touch input, auth, data or third parties | Addy Osmani |
+| [source-driven-development](source-driven-development/) | Checks official docs for the exact library versions in use before writing framework code, and cites them | Addy Osmani |
+| [tdd](tdd/) | Writes a failing regression test before a bug fix when that's cheap, and the closest useful check when it isn't. Invoked with `/tdd` | pstack |
+| [wizard](wizard/) | Generates a step-by-step bash script that walks a human through manual setup (dashboards, API keys, secrets) | Matt Pocock |
