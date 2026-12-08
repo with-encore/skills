@@ -7,6 +7,8 @@ A collection of [Agent Skills](https://docs.anthropic.com/en/docs/agents-and-too
 | [`technical/`](technical/) | Engineering and data skills: code, pipelines, analysis, tooling |
 | [`non-technical/`](non-technical/) | Writing, research, planning, communication, business and operations |
 
+**New here?** Read the [guide](GUIDE.md): which skill to use for what, how to start each one, and how they chain together.
+
 ## What is a skill?
 
 A skill is a folder with a `SKILL.md` file: YAML frontmatter (`name`, `description`) followed by instructions. Claude reads the description to decide when to load the skill, then follows the instructions. A skill can also bundle scripts, references and templates.
