@@ -28,3 +28,11 @@ Start from [`../template/SKILL.md`](../template/SKILL.md).
 | [source-driven-development](source-driven-development/) | Checks official docs for the exact library versions in use before writing framework code, and cites them | Addy Osmani |
 | [tdd](tdd/) | Writes a failing regression test before a bug fix when that's cheap, and the closest useful check when it isn't. Invoked with `/tdd` | pstack |
 | [wizard](wizard/) | Generates a step-by-step bash script that walks a human through manual setup (dashboards, API keys, secrets) | Matt Pocock |
+| [constraint-driven-development](constraint-driven-development/) | Interviews you for the project's quality bar, writes it to `CONSTRAINTS.md` with real numbers, and flags changes that quietly lower it | Addy Osmani |
+| [interrogate](interrogate/) | Three adversaries in separate git worktrees try to break a change; only findings proven by a run survive. Invoked with `/interrogate` | pstack (rewritten to stand alone) |
+| [web-quality-audit](web-quality-audit/) | Lighthouse-style audit of a site across performance, accessibility, SEO and best practices. Install the six web skills together | Addy Osmani |
+| [web-performance](web-performance/) | Speeds up page loads: resources, images, fonts, caching, JavaScript | Addy Osmani |
+| [core-web-vitals](core-web-vitals/) | Fixes LCP, INP and CLS using field and lab measurements | Addy Osmani |
+| [web-accessibility](web-accessibility/) | WCAG 2.2 audit and fixes: keyboard, screen readers, contrast, forms | Addy Osmani |
+| [web-seo](web-seo/) | Search visibility: meta tags, structured data, sitemaps, crawlability | Addy Osmani |
+| [web-best-practices](web-best-practices/) | Modern web security, compatibility and code-quality practices | Addy Osmani |
