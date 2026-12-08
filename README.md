@@ -13,15 +13,18 @@ A skill is a folder with a `SKILL.md` file: YAML frontmatter (`name`, `descripti
 
 ## Using these skills
 
-**Claude Code** — copy (or symlink) a skill folder into your skills directory:
+**Claude Code** — clone the repo and run the install script:
 
 ```bash
-# personal, available in every project
-cp -r technical/my-skill ~/.claude/skills/
-
-# or project-scoped
-cp -r technical/my-skill /path/to/project/.claude/skills/
+git clone https://github.com/with-encore/skills.git
+cd skills
+./install.sh                  # everything, into ~/.claude/skills
+./install.sh technical        # one group
+./install.sh tdd wizard       # named skills
+./install.sh --list           # see what's available
 ```
+
+Options: `--link` symlinks instead of copying, so a `git pull` updates the installed skills. `--dest <project>/.claude/skills` installs for one project only. `--force` replaces skills that are already installed (otherwise they're skipped). Start a new Claude Code session afterwards to load them.
 
 **Claude.ai / Claude desktop** — zip the skill folder and upload it under *Settings → Capabilities → Skills*.
 
@@ -43,6 +46,20 @@ Some skills here are adapted from other MIT-licensed collections. When porting o
 4. Drop other harnesses' config files, such as `agents/openai.yaml`.
 5. Don't port what Claude Code already has built in (`/code-review`, `/security-review`, `/simplify`).
 
+## Credits
+
+Many of the skills here are adapted from, or built on ideas by, these people. Thank you for publishing your work openly.
+
+| Creator | Original work | Skills here that use it |
+|---|---|---|
+| **Addy Osmani** | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `constraint-driven-development`, `decisions-and-docs` (with Matt Pocock), `security-and-hardening`, `source-driven-development` |
+| **Addy Osmani** | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | `core-web-vitals`, `web-accessibility`, `web-best-practices`, `web-performance`, `web-quality-audit`, `web-seo` |
+| **Matt Pocock** | [mattpocock/skills](https://github.com/mattpocock/skills) | `decisions-and-docs` (with Addy Osmani), `diagnosing-bugs`, `grilling`, `handoff`, `wizard`, and the bad-test patterns in `tdd` |
+| **Lauren Tan** ([@poteto](https://github.com/poteto)) | pstack, in [cursor/plugins](https://github.com/cursor/plugins) | `blast-radius`, `correct`, `engineering-principles`, `interrogate`, `tdd`, `unslop` |
+| **Excalidraw** | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | The diagram format and hand-drawn style that `whiteboard-to-notion` renders |
+
+Each adapted skill keeps its original author's license in its own `LICENSE` file, and ends with a `## Source` section linking the exact upstream commit and listing what we changed.
+
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). Adapted skills remain under their original authors' copyright, as stated in each skill's `LICENSE` file.
