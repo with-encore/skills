@@ -60,6 +60,26 @@ Many of the skills here are adapted from, or built on ideas by, these people. Th
 
 Each adapted skill keeps its original author's license in its own `LICENSE` file, and ends with a `## Source` section linking the exact upstream commit and listing what we changed.
 
+## Related skills elsewhere
+
+Skills we recommend that live in other repos. They aren't copied here, so install them from their source.
+
+### Scott Robinson's [quad/vibes](https://github.com/quad/vibes)
+
+| Skill | What it does |
+|---|---|
+| `fix-pr` | Works through a PR's unresolved review comments: triages each one, fixes valid ones with test-first commits, and posts replies only after you confirm |
+| `multi-perspective-review` | Reviews a plan, doc, decision or code with several subagents holding deliberately different viewpoints, then merges their findings |
+| `terseness-review` | Trims the comments, docstrings and commit messages in your own changes to what a reader can't get from the code |
+| `build-skill` | Guides writing a new `SKILL.md`: pick its shape, and include only what the model would otherwise get wrong |
+
+Install in Claude Code:
+
+```
+/plugin marketplace add quad/vibes
+/plugin install fix-pr@vibes
+```
+
 ## License
 
 [MIT](LICENSE). Adapted skills remain under their original authors' copyright, as stated in each skill's `LICENSE` file.
