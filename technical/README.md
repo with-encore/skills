@@ -36,3 +36,4 @@ Start from [`../template/SKILL.md`](../template/SKILL.md).
 | [web-accessibility](web-accessibility/) | WCAG 2.2 audit and fixes: keyboard, screen readers, contrast, forms | Addy Osmani |
 | [web-seo](web-seo/) | Search visibility: meta tags, structured data, sitemaps, crawlability | Addy Osmani |
 | [web-best-practices](web-best-practices/) | Modern web security, compatibility and code-quality practices | Addy Osmani |
+| [decisions-and-docs](decisions-and-docs/) | Keeps the project's GLOSSARY.md, architecture decision records (ADRs) and docs true, and detects docs that drifted from the code | Addy Osmani and Matt Pocock (merged) |
